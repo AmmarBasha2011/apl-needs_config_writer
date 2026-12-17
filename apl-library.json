@@ -1,0 +1,20 @@
+{
+  "name": "needs_config_writer",
+  "package": "needs-config-writer",
+  "version": "1.0.0",
+  "title": "مكتبة needs_config_writer للغة APL",
+  "description": "مكتبة needs_config_writer للغة APL. كلمات عربية للغة APL تلف حزمة needs_config_writer.",
+  "entry": "needs_config_writer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "needs-config-writer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "needs_config_writer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-needs_config_writer"
+}
